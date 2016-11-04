@@ -14,5 +14,5 @@ After a short amount of time, you get the results:
 
 [[https://raw.githubusercontent.com/GATB/gatb-core-tuto/master/docs/gatb-compiler-result.png]]
 
-(8): in this panel, you can review the c++ compiler output
-(9): in this panel, you can see the results of the code execution.
+* (8): in this panel, you can review the c++ compiler output
+* (9): in this panel, you can see the results of the code execution.
