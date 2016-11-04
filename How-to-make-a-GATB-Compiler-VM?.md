@@ -9,7 +9,7 @@ Then:
     apt-get install cmake
     apt-get install zlib1g-dev
     
-    # we install GATB-Core (official release)
+    # we install GATB-Core (official release v1.2.2; update as needed)
     cd /opt
     git clone https://github.com/GATB/gatb-core.git
     git checkout v1.2.2
