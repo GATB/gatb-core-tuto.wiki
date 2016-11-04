@@ -6,5 +6,5 @@ Here is a document for users:
 
 Here are some technical documents:
 
-* [Server side tech notice](/GATB/gatb-core-tuto/wiki/How-does-work-the-online-GATB-compiler%3F)
+* [Server side tech notice](/GATB/gatb-core-tuto/wiki/How-does-the-online-GATB-compiler-work%3F)
 * [Client side tech notice](/GATB/gatb-core-tuto/wiki/How-does-the-client-side-work%3F)
