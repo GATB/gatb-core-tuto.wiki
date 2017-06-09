@@ -15,4 +15,4 @@ When you click on the [Compile and Run] button, available on each lesson page, t
 
 Then, the GATB-Compiler is invoked by A||GO to compile the code and execute it. 
 
-When the job is finished, the browser loads two log files that are automatically displayed in appropriate panels at the bottom of the [Compile and Run] button.
+When the job has finished, the browser loads two log files that are automatically displayed in appropriate panels at the bottom of the [Compile and Run] button.
